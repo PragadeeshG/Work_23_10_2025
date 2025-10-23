@@ -1,0 +1,15 @@
+create table if not exists insights_clients_authorization(
+authorizer_id bigint not null,
+insights_clients_cat_code varchar(255) null,
+insights_clients_sub_cat_code varchar(255) null,
+dimension_owner varchar(255) null,
+dimension_verifier varchar(255) null,
+dimension_completion_team varchar(255) null,
+email_group varchar(255) null,
+ref_data_id bigint null,
+sequence Integer null,
+modular_data varchar(255) null,
+creation_date varchar(255) null,
+modified_date varchar(255) null,
+entity_state varchar(255) null,
+constraint insights_clients_authorization_pk primary key(authorizer_id));
